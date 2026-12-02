@@ -4,7 +4,7 @@
 
 This example shows how to use Django 5 on Azure App Service
 
-Last updated: 18-11-2026
+Last updated: 02-12-2026
 
 Python version: 3.12
 
